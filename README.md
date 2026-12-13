@@ -25,7 +25,7 @@ The project simulates a software testing process to demonstrate QA skills acquir
 ## Tools and Technologies
 
 - GitHub
-- Microsoft Excel
+- Google Sheets
 - Jira
 - Postman
 - SQL
